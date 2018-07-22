@@ -11,6 +11,7 @@ Welcome to the kybook-reader.com wiki!
 7. Select the tick icon at the top right of the screen.
 8. Select `Select All` from the bottom left of the screen.
 9. Select `Move` from the bottom middle of the screen (you can change this to 'Copy' later).
-10. If you wish to copy rather than move your books, select the line in red that changes between Move/Copy.
-11. Select `Select Folder` (even if there aren't any folders to select). 'File Transfer' should begin.
+10. Select 'iPad' from 'Current File Storages'.
+11. If you wish to copy rather than move your books, select '(Tap to switch Move/Copy)'.
+12. Select `Select Folder` (even if there aren't any folders to select). 'File Transfer' should begin.
 
